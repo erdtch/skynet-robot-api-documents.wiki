@@ -1,22 +1,24 @@
 # Bid/Offer
-----
-  Returns json data about bid/offer information.
+
+---
+
+Returns json data about bid/offer information.
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/bidoffer/<brokerCode>/<accountNo>`
+`https://trade.erd.ai/robot/api/v1/bidoffer/<brokerCode>/<accountNo>`
 
 ## Method:
 
-  `POST`
+`POST`
 
 ## Required
-  Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
- 
+
+Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
 
 ## Payload
 
- - `symbols` : symbol list
+- `symbols` : symbol list
 
 ## Sample Payload
 
@@ -31,9 +33,10 @@
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "T",
@@ -139,9 +142,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",

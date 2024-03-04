@@ -1,55 +1,55 @@
 # Place Order
-----
-  Send place order to backend broker
+
+---
+
+Send place order to backend broker
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/placeOrder/<brokerCode>`
+`https://trade.erd.ai/robot/api/v1/placeOrder/<brokerCode>`
 
 ## Method:
 
-  `POST`
+`POST`
 
 ## Required
-  Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
- 
+
+Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
 
 ## Payload
 
- - `accountNo` : your account number
- - `symbol` : product symbol
- - `position` : For stock product Buy > O, Sell > C
- - `side` : Buy > B, Sell > S
- - `volume` : trade volume
- - `price` : trade price
- - `priceType` : 
-    * *ATO*
-    * *ATC*
-    * *LIMIT*
-    * *MP*
-    * *MP-MKT*
-    * *MP-MTL* 
-     
- - `validityType`:
-    * *GTA*
-    * *DAY*
-    * *AUTO-M*
-    * *GTC*
-    * *FOK*
-    * *IOC*
-    * *GTS*
-    * *GTT*
-     
-  -  `pbVolume` : Iceburg volume
-  -  `takeProfitPrice`
-  -  `stopLossPrice`
-  -  `note`
-  -  `ttf`
+- `accountNo` : your account number
+- `symbol` : product symbol
+- `position` : For stock product Buy > O, Sell > C
+- `side` : Buy > B, Sell > S
+- `volume` : trade volume
+- `price` : trade price
+- `priceType` :
+  - _ATO_
+  - _ATC_
+  - _LIMIT_
+  - _MP_
+  - _MP-MKT_
+  - _MP-MTL_
+- `validityType`:
+  - _GTA_
+  - _DAY_
+  - _AUTO-M_
+  - _GTC_
+  - _FOK_
+  - _IOC_
+  - _GTS_
+  - _GTT_
+- `pbVolume` : Iceburg volume
+- `takeProfitPrice`
+- `stopLossPrice`
+- `note`
+- `ttf`
 
 ## Sample Payload
 
 ```
-{  
+{
    "accountNo":"1234567-8",
    "symbol":"PTT",
    "position":"O",
@@ -68,9 +68,10 @@
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "T",
@@ -83,9 +84,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",
@@ -94,10 +96,11 @@
 }
 ```
 
-  OR
+OR
 
-  * **Code:** 200
-    **Content:** 
+- **Code:** 200
+  **Content:**
+
 ```
 {
     "status": "F",

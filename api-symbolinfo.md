@@ -1,23 +1,27 @@
 # Portfolio Info
-----
-  Returns json data about symbol.
+
+---
+
+Returns json data about symbol.
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/symbol/<brokerCode>/<accountNo>?symbol=<symbol>`
+`https://trade.erd.ai/robot/api/v1/symbol/<brokerCode>/<accountNo>?symbol=<symbol>`
 
 ## Method:
 
-  `GET`
+`GET`
 
 ## Required:
-   Header : `X-API-KEY`
+
+Header : `X-API-KEY`
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
    "internalId":"833",
@@ -68,9 +72,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",
@@ -79,11 +84,12 @@
 }
 ```
 
-  OR
+OR
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",

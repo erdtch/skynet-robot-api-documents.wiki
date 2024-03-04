@@ -1,23 +1,27 @@
 # Portfolio Info
-----
-  Returns json data about portfolio.
+
+---
+
+Returns json data about portfolio.
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/portfolio/<brokerCode>/<accountNo>`
+`https://trade.erd.ai/robot/api/v1/portfolio/<brokerCode>/<accountNo>`
 
 ## Method:
 
-  `GET`
+`GET`
 
 ## Required:
-   Header : `X-API-KEY`
+
+Header : `X-API-KEY`
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "T",
@@ -78,9 +82,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",
@@ -89,11 +94,12 @@
 }
 ```
 
-  OR
+OR
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",

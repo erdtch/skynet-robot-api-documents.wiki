@@ -1,24 +1,27 @@
 # Order Info
-----
-  Returns json data about order information.
+
+---
+
+Returns json data about order information.
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/order/<brokerCode>/<accountNo>`
+`https://trade.erd.ai/robot/api/v1/order/<brokerCode>/<accountNo>`
 
 ## Method:
 
-  `GET`
+`GET`
 
 ## Required:
 
-  Header : `X-API-KEY`
+Header : `X-API-KEY`
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "T",
@@ -66,9 +69,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",

@@ -1,36 +1,39 @@
 # Cancel Order
-----
-  Cancel placed order.
+
+---
+
+Cancel placed order.
 
 ## URL
 
-  `http://122.8.148.106/robot/api/v1/cancelOrder/<brokerCode>`
+`https://trade.erd.ai/robot/api/v1/cancelOrder/<brokerCode>`
 
 ## Method:
 
-  `POST`
+`POST`
 
 ## Required:
 
-  Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
+Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
 
 ## Payload
-  - `accountNo` : your account number
-  - `orderNo` : Order number that you want to cancel
-  - `symbol` : product symbol
-  - `side` : B, S
-  - `priceType` : 
-    * *ATO*
-    * *ATC*
-    * *LIMIT*
-    * *MP*
-    * *MP-MKT*
-    * *MP-MTL* 
+
+- `accountNo` : your account number
+- `orderNo` : Order number that you want to cancel
+- `symbol` : product symbol
+- `side` : B, S
+- `priceType` :
+  - _ATO_
+  - _ATC_
+  - _LIMIT_
+  - _MP_
+  - _MP-MKT_
+  - _MP-MTL_
 
 ## Sample Payload
 
 ```
-{  
+{
    "accountNo":"1234567-8",
    "orderNo":"4867",
    "symbol":"MINT",
@@ -41,14 +44,15 @@
 
 ## Success Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
-{  
+{
    "status":"T",
    "message":"Success",
-   "data":{  
+   "data":{
       "orderNo":"4867"
    }
 }
@@ -56,9 +60,10 @@
 
 ## Error Response:
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",
@@ -67,11 +72,12 @@
 }
 ```
 
-  OR
+OR
 
-  * **Code:** 200
+- **Code:** 200
 
-    **Content:** 
+  **Content:**
+
 ```
 {
     "status": "F",
